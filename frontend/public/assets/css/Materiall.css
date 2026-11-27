@@ -1,0 +1,23 @@
+.boook {
+
+
+    margin: 0 -5px;
+
+}
+
+/* Clear floats after the columns */
+.boook:after {
+    content: "";
+    display: table;
+    clear: both;
+
+}
+
+
+.columnm {
+    float: left;
+
+    width: 20%;
+    padding: 10px;
+
+}
